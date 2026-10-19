@@ -1,0 +1,13 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+mlflow.db
+mlflow.db-*
+mlflow_artifacts/
+mlruns/
+plots/
+.env
+.env.*
+!.env.example
